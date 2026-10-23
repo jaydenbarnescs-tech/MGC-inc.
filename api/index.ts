@@ -94,7 +94,7 @@ app.post(
 
     try {
       const genAI = new GoogleGenAI({ apiKey });
-      const model = process.env.GEMINI_MODEL || "gemini-2.5-flash-image";
+      const model = process.env.GEMINI_MODEL || "gemini-nano-banana-2.1";
       console.log("[Backend] Using model:", model);
 
       const response = await (genAI as any).models.generateContent({

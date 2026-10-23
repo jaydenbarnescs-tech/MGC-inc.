@@ -82,7 +82,7 @@ app.post(
 
     try {
       const response = await (genAI as any).models.generateContent({
-      model: process.env.GEMINI_MODEL || 'gemini-2.5-flash-image',
+      model: process.env.GEMINI_MODEL || 'gemini-nano-banana-2.1',
       contents: {
         parts: [{ text: prompt }]
       },
